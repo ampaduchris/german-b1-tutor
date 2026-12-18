@@ -1622,3 +1622,11 @@ by Chris.
 - Decision: `pitch` is a one-sentence summary written for the portfolio site; the README keeps its own wording.
 - [NOT VERIFIED] The count was collected, not run to completion. The 25 Oct 2026 regression entry above records 172 passing at release.
 - [NOT VERIFIED] `SECURITY.md`, `docs/DEVIATIONS.md` and `docs/reviews/` are still absent from this repo (see the entry above).
+
+## 18 Dec 2026: security updates
+
+- Changed: `uv.lock` only. authlib, certifi, cryptography, joserfc, pyasn1, urllib3 and cffi moved to patched releases.
+- Evidence: 177 tests pass on Python 3.11 and 3.13; `agent.py` imports.
+- Left open: two medium alerts on opentelemetry-api. The pinned google-adk 2.11.0 holds that package back.
+- [NOT VERIFIED] The agent was not run against a model after the update.
+- Model: Opus 5.5.
